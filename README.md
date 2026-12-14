@@ -1,2 +1,2 @@
 # PromeRotation-RDM
-Shiron? ???? ACR for PromeRotation
+这只是一个刺剑小B
