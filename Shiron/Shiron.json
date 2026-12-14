@@ -1,0 +1,17 @@
+{
+    "author":  "Shiron丶",
+    "version":  "1.0.0.0",
+    "description":  "赤魔法师 ACR（Shiron丶）— 循环/起手/QT/音效/时间轴节点",
+    "supportedJobs":  [
+                          {
+                              "contentScope":  "Routine",
+                              "job":  "RDM"
+                          }
+                      ],
+    "apiVersion":  15,
+    "referencePromeVersion":  "1.5.12.0",
+    "downloadUrl":  "https://raw.githubusercontent.com/Shiron510/PromeRotation-RDM/main/Shiron/Shiron.zip",
+    "sourceRepositoryUrl":  "https://github.com/Shiron510/PromeRotation-RDM",
+    "sponsorUrl":  "",
+    "sha256":  "745ab9a1d20a32c110cf6b5204a5a5396c5d662ed4aa470d50c02b62bc044106"
+}
