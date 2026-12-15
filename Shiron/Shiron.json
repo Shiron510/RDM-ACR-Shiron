@@ -1,17 +1,17 @@
 {
-    "author":  "Shiron丶",
-    "version":  "1.0.0.1",
-    "description":  "赤魔法师 ACR（Shiron丶）",
-    "supportedJobs":  [
-                          {
-                              "contentScope":  "Routine",
-                              "job":  "RDM"
-                          }
-                      ],
-    "apiVersion":  15,
-    "referencePromeVersion":  "1.5.12.0",
-    "downloadUrl":  "https://raw.githubusercontent.com/Shiron510/RDM-ACR-Shiron/main/Shiron/Shiron.zip",
-    "sourceRepositoryUrl":  "https://github.com/Shiron510/RDM-ACR-Shiron",
-    "sponsorUrl":  "",
-    "sha256":  "f74497645b348fdf6147908eacd01370bcfc6f2e872d5e3c58511bf0f36dfef0"
+    "author": "Shiron丶",
+    "version": "1.0.0.2",
+    "description": "赤魔法师 ACR（Shiron丶）",
+    "supportedJobs": [
+        {
+            "contentScope": "Routine",
+            "job": "RDM"
+        }
+    ],
+    "apiVersion": 15,
+    "referencePromeVersion": "1.5.12.2",
+    "downloadUrl": "https://raw.githubusercontent.com/Shiron510/RDM-ACR-Shiron/main/Shiron/Shiron.zip",
+    "sourceRepositoryUrl": "https://github.com/Shiron510/RDM-ACR-Shiron",
+    "sponsorUrl": "",
+    "sha256": "46b1dca66c8e2e18ac06f1804ce7d2ff6ce01463306fe76e103e03aa3a9167c1"
 }
