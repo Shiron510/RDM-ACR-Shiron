@@ -1,6 +1,6 @@
 {
     "author": "Shiron丶",
-    "version": "1.0.0.4",
+    "version": "1.0.0.5",
     "description": "赤魔法师 ACR（Shiron丶）",
     "supportedJobs": [
         {
@@ -13,5 +13,5 @@
     "downloadUrl": "https://raw.githubusercontent.com/Shiron510/RDM-ACR-Shiron/main/Shiron/Shiron.zip",
     "sourceRepositoryUrl": "https://github.com/Shiron510/RDM-ACR-Shiron",
     "sponsorUrl": "",
-    "sha256": "41efc78f9f0a256b9ef1f95b579beeed96934f675475b0bdc2b2e452e14c63e3"
+    "sha256": "c2340dc091e7276372f3ea2f470822e5102d8b8702ad33c6f7888869358b0d2e"
 }
