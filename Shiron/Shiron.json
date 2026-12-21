@@ -1,6 +1,6 @@
 {
     "author": "Shiron丶",
-    "version": "1.0.0.5",
+    "version": "1.0.0.6",
     "description": "剑与魔法交织，优雅与爆发并存。专属于你的赤魔法师战斗助手。",
     "supportedJobs": [
         {
@@ -13,5 +13,5 @@
     "downloadUrl": "https://raw.githubusercontent.com/Shiron510/RDM-ACR-Shiron/main/Shiron/Shiron.zip",
     "sourceRepositoryUrl": "https://github.com/Shiron510/RDM-ACR-Shiron",
     "sponsorUrl": "",
-    "sha256": "c2340dc091e7276372f3ea2f470822e5102d8b8702ad33c6f7888869358b0d2e"
+    "sha256": "b7243711a2d704d6107b10388f12982c1d0a227c9a1f999329a71a8fa54eb188"
 }
