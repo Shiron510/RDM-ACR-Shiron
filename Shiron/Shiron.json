@@ -1,17 +1,21 @@
 {
-    "author": "Shiron丶",
-    "version": "1.0.0.6",
-    "description": "剑与魔法交织，优雅与爆发并存。专属于你的赤魔法师战斗助手。",
-    "supportedJobs": [
-        {
-            "contentScope": "Routine",
-            "job": "RDM"
-        }
-    ],
-    "apiVersion": 15,
-    "referencePromeVersion": "1.5.12.2",
-    "downloadUrl": "https://raw.githubusercontent.com/Shiron510/RDM-ACR-Shiron/main/Shiron/Shiron.zip",
-    "sourceRepositoryUrl": "https://github.com/Shiron510/RDM-ACR-Shiron",
-    "sponsorUrl": "",
-    "sha256": "b7243711a2d704d6107b10388f12982c1d0a227c9a1f999329a71a8fa54eb188"
+  "author": "Shiron丶",
+  "version": "1.0.0.7",
+  "description": "赤魔法师与召唤师双职业 ACR，支持职业独立设置、PTL 时间轴和三套界面主题。",
+  "supportedJobs": [
+    {
+      "contentScope": "Routine",
+      "job": "RDM"
+    },
+    {
+      "contentScope": "Routine",
+      "job": "SMN"
+    }
+  ],
+  "apiVersion": 15,
+  "referencePromeVersion": "1.5.12.2",
+  "downloadUrl": "https://raw.githubusercontent.com/Shiron510/RDM-ACR-Shiron/main/Shiron/Shiron.zip",
+  "sourceRepositoryUrl": "https://github.com/Shiron510/RDM-ACR-Shiron",
+  "sponsorUrl": "",
+  "sha256": "8652e46e0ddf7e651ee6f671aff4e817b0dbeaf3773b616e299ea0ab298760f6"
 }
