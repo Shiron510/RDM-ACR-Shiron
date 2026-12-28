@@ -1,6 +1,6 @@
 {
   "author": "Shiron丶",
-  "version": "1.0.0.9",
+  "version": "1.0.0.10",
   "description": "赤魔法师与召唤师双职业 ACR，支持职业独立设置、PTL 时间轴和三套界面主题。",
   "supportedJobs": [
     {
@@ -17,5 +17,5 @@
   "downloadUrl": "https://raw.githubusercontent.com/Shiron510/RDM-ACR-Shiron/main/Shiron/Shiron.zip",
   "sourceRepositoryUrl": "https://github.com/Shiron510/RDM-ACR-Shiron",
   "sponsorUrl": "",
-  "sha256": "31c4320219957e5cde9418e54f10cdd69076b631ed5dad433546311801973ca9"
+  "sha256": "52abde6f89c2535e81d2fa883c8ceb50e88142e73040d324191712df579fe004"
 }
